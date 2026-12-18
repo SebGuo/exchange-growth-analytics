@@ -1,0 +1,69 @@
+month,channel,status,waived_fills,excluded_usdt,waived_only
+2025-07,BD,Abuse review,1,11757,0
+2025-07,BD,Eligible,22,236247,5
+2025-07,Direct,Eligible,5,56636,1
+2025-07,KOL,Eligible,25,276117,11
+2025-07,Organic,Eligible,13,142880,3
+2025-07,Paid search,Eligible,24,263940,11
+2025-07,Paid search,VPN pending,1,10350,0
+2025-07,Paid social,Eligible,22,237423,11
+2025-07,Referral,Eligible,21,224959,10
+2025-07,Referral,VPN pending,1,10210,0
+2025-08,BD,Eligible,22,280200,7
+2025-08,Direct,Eligible,12,155007,5
+2025-08,Direct,VPN pending,1,13157,0
+2025-08,KOL,Eligible,20,253634,5
+2025-08,Organic,Eligible,15,191076,3
+2025-08,Paid search,Eligible,22,278149,9
+2025-08,Paid social,Eligible,30,379247,18
+2025-08,Referral,Confirmed abuse,1,12765,0
+2025-08,Referral,Eligible,22,282657,7
+2025-08,Referral,VPN pending,3,37287,1
+2025-09,BD,Eligible,20,294528,5
+2025-09,Direct,Abuse review,1,15138,1
+2025-09,Direct,Eligible,9,133169,2
+2025-09,KOL,Eligible,16,232240,7
+2025-09,Organic,Confirmed abuse,2,29758,0
+2025-09,Organic,Eligible,15,218355,9
+2025-09,Organic,VPN pending,2,28533,1
+2025-09,Paid search,Confirmed abuse,1,13990,1
+2025-09,Paid search,Eligible,35,520940,15
+2025-09,Paid social,Eligible,31,453577,19
+2025-09,Referral,Eligible,27,394495,11
+2025-10,BD,Abuse review,1,17742,0
+2025-10,BD,Confirmed abuse,1,16965,1
+2025-10,BD,Eligible,21,346934,4
+2025-10,Direct,Eligible,10,164512,0
+2025-10,KOL,Eligible,26,432977,13
+2025-10,Organic,Eligible,22,367812,9
+2025-10,Paid search,Eligible,24,402225,7
+2025-10,Paid search,Failed recheck,1,16860,0
+2025-10,Paid social,Eligible,29,491131,14
+2025-10,Referral,Confirmed abuse,1,16307,0
+2025-10,Referral,Eligible,24,402085,9
+2025-10,Referral,VPN pending,2,34294,1
+2025-11,BD,Confirmed abuse,1,19016,0
+2025-11,BD,Eligible,23,430060,6
+2025-11,Direct,Eligible,16,302835,2
+2025-11,KOL,Eligible,27,509414,14
+2025-11,Organic,Confirmed abuse,1,18827,0
+2025-11,Organic,Eligible,13,245423,6
+2025-11,Organic,VPN pending,1,18190,1
+2025-11,Paid search,Eligible,22,410652,4
+2025-11,Paid social,Confirmed abuse,1,17896,1
+2025-11,Paid social,Eligible,36,674132,15
+2025-11,Paid social,VPN pending,2,36527,1
+2025-11,Referral,Confirmed abuse,1,19114,0
+2025-11,Referral,Eligible,21,398349,6
+2025-11,Referral,VPN pending,1,18456,1
+2025-12,BD,Eligible,23,481993,6
+2025-12,BD,VPN pending,1,21641,0
+2025-12,Direct,Eligible,16,337485,8
+2025-12,KOL,Eligible,27,565582,14
+2025-12,Organic,Eligible,26,542919,8
+2025-12,Organic,VPN pending,1,20969,1
+2025-12,Paid search,Eligible,31,649535,14
+2025-12,Paid search,VPN pending,1,20129,1
+2025-12,Paid social,Eligible,34,717146,15
+2025-12,Referral,Eligible,21,438844,9
+2025-12,Referral,VPN pending,1,21270,0

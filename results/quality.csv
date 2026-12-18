@@ -1,176 +1,184 @@
 month,channel,status,accounts,traders,vpn,passed
-2025-03,BD,Abuse review,3,1,0,0
-2025-03,BD,Confirmed abuse,5,1,0,0
-2025-03,BD,Eligible,259,103,19,19
-2025-03,BD,VPN pending,3,1,3,0
-2025-03,Direct,Eligible,108,43,5,5
-2025-03,Direct,VPN pending,1,0,1,0
-2025-03,KOL,Confirmed abuse,5,3,1,1
-2025-03,KOL,Eligible,268,81,17,17
-2025-03,KOL,Failed recheck,2,0,2,0
-2025-03,KOL,VPN pending,3,0,3,0
-2025-03,Organic,Confirmed abuse,1,1,0,0
-2025-03,Organic,Eligible,171,70,14,14
-2025-03,Organic,Failed recheck,1,0,1,0
-2025-03,Organic,VPN pending,1,1,1,0
-2025-03,Paid search,Confirmed abuse,1,0,0,0
-2025-03,Paid search,Eligible,298,86,19,19
-2025-03,Paid search,Failed recheck,1,0,1,0
-2025-03,Paid search,VPN pending,3,2,3,0
-2025-03,Paid social,Abuse review,2,1,0,0
-2025-03,Paid social,Confirmed abuse,6,1,0,0
-2025-03,Paid social,Eligible,423,86,24,24
-2025-03,Paid social,Failed recheck,3,1,3,0
-2025-03,Paid social,VPN pending,7,0,7,0
-2025-03,Referral,Confirmed abuse,2,0,0,0
-2025-03,Referral,Eligible,219,83,19,19
-2025-03,Referral,Failed recheck,1,0,1,0
-2025-03,Referral,VPN pending,3,2,3,0
-2025-04,BD,Confirmed abuse,3,1,0,0
-2025-04,BD,Eligible,254,115,16,16
-2025-04,BD,VPN pending,4,3,4,0
-2025-04,Direct,Abuse review,1,0,0,0
-2025-04,Direct,Confirmed abuse,4,1,0,0
-2025-04,Direct,Eligible,109,45,7,7
-2025-04,Direct,VPN pending,2,2,2,0
-2025-04,KOL,Confirmed abuse,3,1,0,0
-2025-04,KOL,Eligible,310,93,21,21
-2025-04,KOL,Failed recheck,1,0,1,0
-2025-04,KOL,VPN pending,5,1,5,0
-2025-04,Organic,Confirmed abuse,4,3,1,1
-2025-04,Organic,Eligible,170,64,12,12
-2025-04,Organic,Failed recheck,1,0,1,0
-2025-04,Paid search,Abuse review,1,0,0,0
-2025-04,Paid search,Confirmed abuse,6,1,1,1
-2025-04,Paid search,Eligible,287,85,21,21
-2025-04,Paid search,Failed recheck,2,0,2,0
-2025-04,Paid search,VPN pending,6,1,6,0
-2025-04,Paid social,Abuse review,4,2,1,1
-2025-04,Paid social,Confirmed abuse,3,1,0,0
-2025-04,Paid social,Eligible,437,103,37,37
-2025-04,Paid social,VPN pending,3,0,3,0
-2025-04,Referral,Abuse review,1,0,0,0
-2025-04,Referral,Confirmed abuse,1,0,1,1
-2025-04,Referral,Eligible,273,104,16,16
-2025-04,Referral,Failed recheck,3,1,3,0
-2025-04,Referral,VPN pending,2,0,2,0
-2025-05,BD,Abuse review,2,1,0,0
-2025-05,BD,Confirmed abuse,3,1,0,0
-2025-05,BD,Eligible,287,127,20,20
-2025-05,BD,Failed recheck,2,2,2,0
-2025-05,BD,VPN pending,4,2,4,0
-2025-05,Direct,Abuse review,1,0,0,0
-2025-05,Direct,Confirmed abuse,2,1,0,0
-2025-05,Direct,Eligible,109,54,8,8
-2025-05,KOL,Abuse review,4,0,2,2
-2025-05,KOL,Confirmed abuse,2,1,0,0
-2025-05,KOL,Eligible,312,87,21,21
-2025-05,KOL,VPN pending,4,1,4,0
-2025-05,Organic,Abuse review,1,1,0,0
-2025-05,Organic,Confirmed abuse,3,1,0,0
-2025-05,Organic,Eligible,186,72,6,6
-2025-05,Organic,VPN pending,2,0,2,0
-2025-05,Paid search,Confirmed abuse,4,1,2,2
-2025-05,Paid search,Eligible,331,120,15,15
-2025-05,Paid search,Failed recheck,2,1,2,0
-2025-05,Paid search,VPN pending,4,1,4,0
-2025-05,Paid social,Abuse review,3,0,0,0
-2025-05,Paid social,Confirmed abuse,7,0,1,1
-2025-05,Paid social,Eligible,454,124,36,36
-2025-05,Paid social,Failed recheck,2,0,2,0
-2025-05,Paid social,VPN pending,6,3,6,0
-2025-05,Referral,Abuse review,1,1,0,0
-2025-05,Referral,Confirmed abuse,6,2,1,1
-2025-05,Referral,Eligible,248,91,11,11
-2025-05,Referral,Failed recheck,2,1,2,0
-2025-05,Referral,VPN pending,6,2,6,0
-2025-06,BD,Abuse review,1,1,0,0
-2025-06,BD,Confirmed abuse,4,2,0,0
-2025-06,BD,Eligible,250,105,15,15
-2025-06,BD,Failed recheck,1,1,1,0
-2025-06,BD,VPN pending,3,0,3,0
-2025-06,Direct,Confirmed abuse,4,2,1,1
-2025-06,Direct,Eligible,131,66,5,5
-2025-06,Direct,Failed recheck,2,2,2,0
-2025-06,Direct,VPN pending,2,1,2,0
-2025-06,KOL,Confirmed abuse,5,3,0,0
-2025-06,KOL,Eligible,341,116,23,23
-2025-06,KOL,Failed recheck,1,0,1,0
-2025-06,KOL,VPN pending,5,2,5,0
-2025-06,Organic,Abuse review,1,0,0,0
-2025-06,Organic,Confirmed abuse,3,1,0,0
-2025-06,Organic,Eligible,215,91,18,18
-2025-06,Organic,Failed recheck,2,0,2,0
-2025-06,Organic,VPN pending,3,1,3,0
-2025-06,Paid search,Abuse review,2,0,0,0
-2025-06,Paid search,Confirmed abuse,3,0,0,0
-2025-06,Paid search,Eligible,283,94,25,25
-2025-06,Paid search,Failed recheck,3,2,3,0
-2025-06,Paid search,VPN pending,2,2,2,0
-2025-06,Paid social,Abuse review,2,0,0,0
-2025-06,Paid social,Confirmed abuse,8,3,1,1
-2025-06,Paid social,Eligible,481,139,23,23
-2025-06,Paid social,Failed recheck,3,0,3,0
-2025-06,Paid social,VPN pending,10,2,10,0
-2025-06,Referral,Confirmed abuse,6,4,1,0
-2025-06,Referral,Eligible,269,118,19,19
-2025-06,Referral,Failed recheck,1,0,1,0
-2025-06,Referral,VPN pending,3,0,3,0
-2025-07,BD,Abuse review,1,1,0,0
-2025-07,BD,Confirmed abuse,4,1,0,0
-2025-07,BD,Eligible,251,116,14,14
-2025-07,BD,Failed recheck,1,0,1,0
-2025-07,BD,VPN pending,4,2,4,0
-2025-07,Direct,Abuse review,1,0,0,0
-2025-07,Direct,Confirmed abuse,1,1,0,0
-2025-07,Direct,Eligible,136,66,13,13
-2025-07,Direct,VPN pending,1,1,1,0
-2025-07,KOL,Confirmed abuse,3,1,1,1
-2025-07,KOL,Eligible,342,107,21,21
-2025-07,KOL,Failed recheck,1,1,1,0
-2025-07,KOL,VPN pending,4,3,4,0
-2025-07,Organic,Confirmed abuse,2,0,0,0
-2025-07,Organic,Eligible,196,94,13,13
-2025-07,Organic,Failed recheck,1,1,1,0
-2025-07,Organic,VPN pending,2,0,2,0
-2025-07,Paid search,Confirmed abuse,2,1,0,0
-2025-07,Paid search,Eligible,349,127,33,33
-2025-07,Paid search,Failed recheck,1,1,1,0
-2025-07,Paid social,Abuse review,3,1,1,1
-2025-07,Paid social,Confirmed abuse,9,2,0,0
-2025-07,Paid social,Eligible,462,127,19,19
-2025-07,Paid social,Failed recheck,1,0,1,0
-2025-07,Paid social,VPN pending,8,3,8,0
-2025-07,Referral,Abuse review,6,2,1,1
-2025-07,Referral,Confirmed abuse,2,1,1,1
-2025-07,Referral,Eligible,295,142,21,21
-2025-07,Referral,Failed recheck,4,3,4,0
-2025-07,Referral,VPN pending,7,5,7,0
-2025-08,BD,Confirmed abuse,5,2,1,1
-2025-08,BD,Eligible,278,127,10,10
-2025-08,BD,Failed recheck,1,1,1,0
-2025-08,BD,VPN pending,6,2,6,0
-2025-08,Direct,Confirmed abuse,1,1,0,0
-2025-08,Direct,Eligible,133,54,8,8
-2025-08,Direct,VPN pending,1,0,1,0
-2025-08,KOL,Confirmed abuse,2,1,0,0
-2025-08,KOL,Eligible,325,89,20,20
-2025-08,KOL,VPN pending,6,2,6,0
-2025-08,Organic,Abuse review,1,0,0,0
-2025-08,Organic,Confirmed abuse,2,1,0,0
-2025-08,Organic,Eligible,226,91,14,14
-2025-08,Organic,VPN pending,1,0,1,0
-2025-08,Paid search,Abuse review,1,1,0,0
-2025-08,Paid search,Confirmed abuse,3,0,1,1
-2025-08,Paid search,Eligible,350,138,27,27
-2025-08,Paid search,VPN pending,3,0,3,0
-2025-08,Paid social,Abuse review,5,2,1,1
-2025-08,Paid social,Confirmed abuse,6,1,0,0
-2025-08,Paid social,Eligible,513,133,46,46
-2025-08,Paid social,Failed recheck,5,1,5,0
-2025-08,Paid social,VPN pending,7,1,7,0
-2025-08,Referral,Abuse review,1,0,0,0
-2025-08,Referral,Confirmed abuse,6,1,0,0
-2025-08,Referral,Eligible,277,97,20,20
-2025-08,Referral,Failed recheck,3,2,3,0
-2025-08,Referral,VPN pending,5,3,5,0
+2025-07,BD,Abuse review,3,1,0,0
+2025-07,BD,Confirmed abuse,5,1,0,0
+2025-07,BD,Eligible,259,103,19,19
+2025-07,BD,VPN pending,3,1,3,0
+2025-07,Direct,Eligible,108,43,5,5
+2025-07,Direct,VPN pending,1,0,1,0
+2025-07,KOL,Confirmed abuse,5,3,1,1
+2025-07,KOL,Eligible,268,81,17,17
+2025-07,KOL,Failed recheck,2,0,2,0
+2025-07,KOL,VPN pending,3,0,3,0
+2025-07,Organic,Confirmed abuse,1,1,0,0
+2025-07,Organic,Eligible,171,70,14,14
+2025-07,Organic,Failed recheck,1,0,1,0
+2025-07,Organic,VPN pending,1,1,1,0
+2025-07,Paid search,Confirmed abuse,1,0,0,0
+2025-07,Paid search,Eligible,298,86,19,19
+2025-07,Paid search,Failed recheck,1,0,1,0
+2025-07,Paid search,VPN pending,3,2,3,0
+2025-07,Paid social,Abuse review,2,1,0,0
+2025-07,Paid social,Confirmed abuse,6,1,0,0
+2025-07,Paid social,Eligible,423,86,24,24
+2025-07,Paid social,Failed recheck,3,1,3,0
+2025-07,Paid social,VPN pending,7,0,7,0
+2025-07,Referral,Confirmed abuse,2,0,0,0
+2025-07,Referral,Eligible,219,83,19,19
+2025-07,Referral,Failed recheck,1,0,1,0
+2025-07,Referral,VPN pending,3,2,3,0
+2025-08,BD,Abuse review,1,1,0,0
+2025-08,BD,Confirmed abuse,1,0,0,0
+2025-08,BD,Eligible,234,89,14,14
+2025-08,BD,Failed recheck,2,1,2,0
+2025-08,BD,VPN pending,1,0,1,0
+2025-08,Direct,Abuse review,1,0,0,0
+2025-08,Direct,Confirmed abuse,2,0,0,0
+2025-08,Direct,Eligible,116,44,6,6
+2025-08,Direct,VPN pending,3,2,3,0
+2025-08,KOL,Confirmed abuse,3,2,0,0
+2025-08,KOL,Eligible,316,91,14,14
+2025-08,KOL,Failed recheck,2,0,2,0
+2025-08,KOL,VPN pending,7,1,7,0
+2025-08,Organic,Eligible,162,63,11,11
+2025-08,Organic,Failed recheck,1,0,1,0
+2025-08,Organic,VPN pending,2,1,2,0
+2025-08,Paid search,Confirmed abuse,6,3,1,0
+2025-08,Paid search,Eligible,294,102,17,17
+2025-08,Paid search,VPN pending,1,0,1,0
+2025-08,Paid social,Abuse review,1,0,0,0
+2025-08,Paid social,Confirmed abuse,3,1,0,0
+2025-08,Paid social,Eligible,440,110,37,37
+2025-08,Paid social,Failed recheck,6,2,6,0
+2025-08,Paid social,VPN pending,8,1,8,0
+2025-08,Referral,Abuse review,2,0,0,0
+2025-08,Referral,Confirmed abuse,3,3,0,0
+2025-08,Referral,Eligible,276,106,21,21
+2025-08,Referral,Failed recheck,1,0,1,0
+2025-08,Referral,VPN pending,5,4,5,0
+2025-09,BD,Abuse review,3,0,1,1
+2025-09,BD,Confirmed abuse,4,1,1,1
+2025-09,BD,Eligible,279,112,11,11
+2025-09,BD,Failed recheck,2,0,2,0
+2025-09,BD,VPN pending,4,2,4,0
+2025-09,Direct,Abuse review,1,0,0,0
+2025-09,Direct,Confirmed abuse,4,2,0,0
+2025-09,Direct,Eligible,96,47,5,5
+2025-09,Direct,Failed recheck,1,0,1,0
+2025-09,Direct,VPN pending,1,1,1,0
+2025-09,KOL,Confirmed abuse,2,0,1,1
+2025-09,KOL,Eligible,306,98,24,24
+2025-09,KOL,Failed recheck,4,1,4,0
+2025-09,KOL,VPN pending,2,1,2,0
+2025-09,Organic,Abuse review,2,1,0,0
+2025-09,Organic,Confirmed abuse,6,5,0,0
+2025-09,Organic,Eligible,183,76,17,17
+2025-09,Organic,Failed recheck,1,1,1,0
+2025-09,Organic,VPN pending,5,1,5,0
+2025-09,Paid search,Abuse review,2,1,0,0
+2025-09,Paid search,Confirmed abuse,5,0,0,0
+2025-09,Paid search,Eligible,326,130,20,20
+2025-09,Paid search,Failed recheck,3,2,3,0
+2025-09,Paid search,VPN pending,4,1,4,0
+2025-09,Paid social,Abuse review,2,2,1,1
+2025-09,Paid social,Confirmed abuse,3,0,0,0
+2025-09,Paid social,Eligible,468,108,32,32
+2025-09,Paid social,Failed recheck,4,0,4,0
+2025-09,Paid social,VPN pending,9,3,9,0
+2025-09,Referral,Confirmed abuse,6,3,1,0
+2025-09,Referral,Eligible,253,105,15,15
+2025-09,Referral,Failed recheck,3,0,3,0
+2025-09,Referral,VPN pending,6,1,6,0
+2025-10,BD,Abuse review,3,2,0,0
+2025-10,BD,Confirmed abuse,6,4,1,1
+2025-10,BD,Eligible,235,111,18,18
+2025-10,BD,Failed recheck,1,1,1,0
+2025-10,BD,VPN pending,2,0,2,0
+2025-10,Direct,Confirmed abuse,1,1,0,0
+2025-10,Direct,Eligible,120,56,9,9
+2025-10,Direct,Failed recheck,2,1,2,0
+2025-10,Direct,VPN pending,1,1,1,0
+2025-10,KOL,Confirmed abuse,7,4,0,0
+2025-10,KOL,Eligible,338,104,24,24
+2025-10,KOL,Failed recheck,1,0,1,0
+2025-10,KOL,VPN pending,4,0,4,0
+2025-10,Organic,Abuse review,1,1,0,0
+2025-10,Organic,Eligible,221,88,11,11
+2025-10,Organic,Failed recheck,1,1,1,0
+2025-10,Organic,VPN pending,2,1,2,0
+2025-10,Paid search,Abuse review,5,4,0,0
+2025-10,Paid search,Confirmed abuse,1,0,0,0
+2025-10,Paid search,Eligible,287,119,17,17
+2025-10,Paid search,Failed recheck,3,1,3,0
+2025-10,Paid search,VPN pending,1,1,1,0
+2025-10,Paid social,Confirmed abuse,9,1,2,1
+2025-10,Paid social,Eligible,484,122,31,31
+2025-10,Paid social,Failed recheck,1,0,1,0
+2025-10,Paid social,VPN pending,11,4,11,0
+2025-10,Referral,Abuse review,2,1,0,0
+2025-10,Referral,Confirmed abuse,5,2,0,0
+2025-10,Referral,Eligible,289,112,16,16
+2025-10,Referral,Failed recheck,1,0,1,0
+2025-10,Referral,VPN pending,5,2,5,0
+2025-11,BD,Abuse review,3,1,0,0
+2025-11,BD,Confirmed abuse,3,3,0,0
+2025-11,BD,Eligible,282,140,17,17
+2025-11,BD,Failed recheck,1,1,1,0
+2025-11,BD,VPN pending,2,0,2,0
+2025-11,Direct,Abuse review,1,0,0,0
+2025-11,Direct,Confirmed abuse,2,1,0,0
+2025-11,Direct,Eligible,126,62,9,9
+2025-11,Direct,VPN pending,1,0,1,0
+2025-11,KOL,Abuse review,3,1,1,1
+2025-11,KOL,Confirmed abuse,1,1,0,0
+2025-11,KOL,Eligible,348,102,24,24
+2025-11,KOL,Failed recheck,3,0,3,0
+2025-11,KOL,VPN pending,4,2,4,0
+2025-11,Organic,Confirmed abuse,4,1,0,0
+2025-11,Organic,Eligible,209,92,9,9
+2025-11,Organic,Failed recheck,1,0,1,0
+2025-11,Organic,VPN pending,4,2,4,0
+2025-11,Paid search,Abuse review,1,0,1,1
+2025-11,Paid search,Confirmed abuse,5,0,1,1
+2025-11,Paid search,Eligible,330,135,20,20
+2025-11,Paid search,Failed recheck,1,0,1,0
+2025-11,Paid search,VPN pending,3,0,3,0
+2025-11,Paid social,Abuse review,1,0,0,0
+2025-11,Paid social,Confirmed abuse,5,0,0,0
+2025-11,Paid social,Eligible,450,137,34,34
+2025-11,Paid social,Failed recheck,2,1,2,0
+2025-11,Paid social,VPN pending,8,1,8,0
+2025-11,Referral,Abuse review,1,0,0,0
+2025-11,Referral,Confirmed abuse,5,2,0,0
+2025-11,Referral,Eligible,284,133,24,24
+2025-11,Referral,Failed recheck,2,0,2,0
+2025-11,Referral,VPN pending,4,1,4,0
+2025-12,BD,Confirmed abuse,5,1,1,1
+2025-12,BD,Eligible,276,125,11,11
+2025-12,BD,Failed recheck,3,3,3,0
+2025-12,BD,VPN pending,6,2,6,0
+2025-12,Direct,Confirmed abuse,2,2,0,0
+2025-12,Direct,Eligible,130,55,10,10
+2025-12,Direct,Failed recheck,1,1,1,0
+2025-12,Direct,VPN pending,1,0,1,0
+2025-12,KOL,Confirmed abuse,3,1,0,0
+2025-12,KOL,Eligible,323,89,24,24
+2025-12,KOL,VPN pending,7,2,7,0
+2025-12,Organic,Abuse review,1,0,0,0
+2025-12,Organic,Confirmed abuse,5,3,0,0
+2025-12,Organic,Eligible,223,88,12,12
+2025-12,Organic,VPN pending,1,0,1,0
+2025-12,Paid search,Abuse review,1,0,0,0
+2025-12,Paid search,Confirmed abuse,6,2,1,1
+2025-12,Paid search,Eligible,344,135,26,26
+2025-12,Paid search,Failed recheck,2,0,2,0
+2025-12,Paid search,VPN pending,4,1,4,0
+2025-12,Paid social,Abuse review,5,2,1,1
+2025-12,Paid social,Confirmed abuse,4,0,0,0
+2025-12,Paid social,Eligible,511,133,45,45
+2025-12,Paid social,Failed recheck,5,1,5,0
+2025-12,Paid social,VPN pending,11,2,11,0
+2025-12,Referral,Abuse review,1,0,0,0
+2025-12,Referral,Confirmed abuse,7,2,0,0
+2025-12,Referral,Eligible,277,93,19,19
+2025-12,Referral,Failed recheck,4,2,4,0
+2025-12,Referral,VPN pending,4,3,4,0

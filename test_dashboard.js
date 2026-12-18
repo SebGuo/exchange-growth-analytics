@@ -7,9 +7,10 @@ const document={
 }
 const js=require('node:fs').readFileSync(__dirname+'/results/index.html','utf8').split('<script>')[1].split('</script>')[0]
 vm.runInNewContext(js,{document,Option:function(){},Blob,URL:{createObjectURL(blob){exported=blob}},setTimeout(){}})
-assert.match(dom.cards.innerHTML,/35.06%/)
+assert.match(dom.waivers.textContent,/952 zero-fee fills/);
+assert.match(dom.cards.innerHTML,/35\.09%/)
 assert.match(dom.insight.textContent,/leads paid/)
-dom.mo.value='2025-08';dom.mo.oninput()
+dom.mo.value='2025-12';dom.mo.oninput()
 assert.match(dom.insight.textContent,/No complete/)
 dom.mo.value='';dom.ch.value='Referral';dom.mode.value='r30';dom.ch.oninput()
 const before=dom.economics.innerHTML
@@ -22,6 +23,6 @@ assert.match(dom.raw.textContent,/12,023/)
 assert.match(dom.raw.textContent,/4,211/)
 assert.match(dom.routes.innerHTML,/mexc-ukgb/)
 dom.ch.value='Direct';dom.ch.oninput()
-assert.match(dom.cards.innerHTML,/726/)
+assert.match(dom.cards.innerHTML,/696/)
 dom.ch.value='KOL';dom.ch.oninput()
 assert.match(dom.routes.innerHTML,/Select Direct/)

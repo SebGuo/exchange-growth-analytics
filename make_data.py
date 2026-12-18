@@ -4,13 +4,13 @@ from pathlib import Path
 from datetime import date,timedelta
 ROOT=Path(__file__).resolve().parent/'inputs'
 rng=random.Random(20250831)
-end=date(2025,8,31)
+end=date(2025,12,31)
 channels=['Referral','Paid social','Creators','Partners','Paid search','Organic']
 counts=[1800,1900,2000,2050,2100,2173]
 users=[];events=[];costs=[]
 def emit(u,kind,d,fee=0,cost=0):
     if d<=end:events.append((len(events)+1,u,kind,d,fee,cost))
-for m,n in enumerate(counts,3):
+for m,n in enumerate(counts,7):
     for c,v in zip(channels,[8200,14500,9600,7400,8800,1500]):
         costs.append((f'2025-{m:02}',c,v*100))
     for _ in range(n):
@@ -19,7 +19,7 @@ for m,n in enumerate(counts,3):
         users.append((len(users)+1,d,channels[i],i))
 # Weighted sampling without replacement fixes the pre-screening first-trader count.
 def score(row):
-    return rng.expovariate([1.25,.68,.85,1.3,1.05,1.15][row[3]]*(1+.035*(row[1].month-3))*min(1,((end-row[1]).days+1)/6))
+    return rng.expovariate([1.25,.68,.85,1.3,1.05,1.15][row[3]]*(1+.035*(row[1].month-7))*min(1,((end-row[1]).days+1)/6))
 chosen={x[0] for x in sorted(users,key=score)[:4211]}
 for u,d,c,i in users:
     active=u in chosen
@@ -36,7 +36,7 @@ for u,d,c,i in users:
         p=[.29,.17,.22,.32,.23,.26][i]*(.46+.54/(1+j/8))
         if not j or rng.random()<p:
             for _ in range(1+int(rng.random()<.21)):
-                size=round(24500*value*rng.uniform(.45,1.55))
+                size=round(13500*value*rng.uniform(.45,1.55))
                 rng.random() # retain the original seeded sampling sequence
                 emit(u,'trade',first+timedelta(days=j),size,0)
 extra=random.Random(741)
@@ -57,6 +57,10 @@ ledger=[]
 for eid,u,kind,day,size,_ in events:
     if kind=='trade' and u in large:size*=420
     ledger.append((eid,u,kind,day,size))
+# Separate zero-fee fills are included in the raw audit only.
+for eid,u,kind,day,size,_ in events:
+    if kind=='deposit' and u%7==0:
+        ledger.append((len(ledger)+1,u,'waived',day,10000+u))
 budget=[]
 for m,c,cents in costs:
     if c=='Referral':

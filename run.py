@@ -17,8 +17,8 @@ def execute(folder,out,start,cutoff):
     source TEXT CHECK(source IN ('Referral','Creators','Partners','Paid social','Paid search','Organic')),
     path TEXT,vpn INTEGER CHECK(vpn IN (0,1)),recheck TEXT CHECK(recheck IN ('passed','pending','failed','na')),
     abuse TEXT CHECK(abuse IN ('confirmed','review','clear')));
-    CREATE TABLE activity(event_id INTEGER PRIMARY KEY,user_id TEXT REFERENCES accounts,kind TEXT CHECK(kind IN ('kyc','deposit','trade')),day TEXT,
-    futures_usdt INTEGER CHECK((kind='trade' AND futures_usdt>0) OR (kind!='trade' AND futures_usdt=0)));
+    CREATE TABLE activity(event_id INTEGER PRIMARY KEY,user_id TEXT REFERENCES accounts,kind TEXT CHECK(kind IN ('kyc','deposit','trade','waived')),day TEXT,
+    futures_usdt INTEGER CHECK((kind IN ('trade','waived') AND futures_usdt>0) OR (kind NOT IN ('trade','waived') AND futures_usdt=0)));
     CREATE TABLE spend(month TEXT,channel TEXT,spend_cents INTEGER CHECK(spend_cents>=0),PRIMARY KEY(month,channel));""")
     for table in ['accounts','activity','spend']:
         with (folder/(table+'.csv')).open(encoding='utf-8-sig',newline='') as f:
@@ -38,7 +38,7 @@ def execute(folder,out,start,cutoff):
     db.executescript((root/'sql/quality.sql').read_text())
     out.mkdir(exist_ok=True,parents=True)
     audit={}
-    for v in ['quality','desk','routes']:
+    for v in ['quality','desk','routes','waivers','tiers']:
         cursor=db.execute('SELECT * FROM '+v+' ORDER BY 1,2,3')
         audit[v]=[dict(r) for r in cursor]
         write(out/(v+'.csv'),[x[0] for x in cursor.description],[x.values() for x in audit[v]])
@@ -47,7 +47,7 @@ def execute(folder,out,start,cutoff):
         write(path/'users.csv',['user_id','signup','channel'],db.execute("SELECT user_id,signup,channel FROM screened WHERE status='Eligible'"))
         write(path/'events.csv',['event_id','user_id','kind','day','fee_cents','cost_cents'],db.execute("""
         SELECT a.event_id,a.user_id,a.kind,a.day,COALESCE(f.gross_micro,0)/10000.0,COALESCE(f.share_micro,0)/10000.0
-        FROM activity a JOIN screened s USING(user_id) LEFT JOIN fills f USING(event_id) WHERE status='Eligible'"""))
+        FROM activity a JOIN screened s USING(user_id) LEFT JOIN fills f USING(event_id) WHERE status='Eligible' AND a.kind!='waived'"""))
         write(path/'spend.csv',['month','channel','spend_cents'],db.execute('SELECT * FROM spend'))
         result=build(path,out,start,cutoff,audit)
     db.close()
@@ -56,8 +56,8 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--data',type=Path,default=root/'inputs')
     p.add_argument('--out',type=Path,default=root/'results')
-    p.add_argument('--start',type=datetime.date.fromisoformat,default=datetime.date(2025,3,1))
-    p.add_argument('--end',type=datetime.date.fromisoformat,default=datetime.date(2025,8,31))
+    p.add_argument('--start',type=datetime.date.fromisoformat,default=datetime.date(2025,7,1))
+    p.add_argument('--end',type=datetime.date.fromisoformat,default=datetime.date(2025,12,31))
     a=p.parse_args()
     rows,audit=execute(a.data,a.out,a.start,a.end)
     print(len(rows),'cohort/channel rows.',a.out/'index.html')

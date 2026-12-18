@@ -36,6 +36,20 @@ SELECT user_id,channel,month,trade_month,SUM(futures_usdt) AS volume,
  SUM(gross_micro-share_micro)/1000000.0 AS net,
  SUM(futures_usdt)>=50000000 AS vip
 FROM fills GROUP BY user_id,channel,month,trade_month;
+-- Individual tiers only. An affiliate channel does not identify a network owner.
+CREATE VIEW tiers AS
+SELECT trade_month,channel,
+ CASE WHEN volume>100000000 THEN 'VVIP' WHEN vip=1 THEN 'VIP' ELSE 'Standard' END AS tier,
+ COUNT(*) AS clients,SUM(volume) AS paid_usdt
+FROM client_month GROUP BY 1,2,3;
+CREATE VIEW waivers AS
+WITH clients AS (
+ SELECT user_id,MAX(kind='trade') AS paid FROM activity GROUP BY user_id
+)
+SELECT substr(signup,1,7) AS month,channel,status,COUNT(*) AS waived_fills,
+ SUM(futures_usdt) AS excluded_usdt,COUNT(DISTINCT CASE WHEN paid=0 THEN user_id END) AS waived_only
+FROM activity JOIN screened USING(user_id) JOIN clients USING(user_id)
+WHERE kind='waived' GROUP BY 1,2,3;
 CREATE VIEW desk AS
 SELECT month,channel,trade_month,COUNT(*) AS traders,SUM(vip) AS vip,
  SUM(volume) AS volume,SUM(vip*volume) AS vip_volume,ROUND(SUM(gross),6) AS gross,
