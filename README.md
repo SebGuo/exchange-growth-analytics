@@ -1,14 +1,14 @@
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **01** &nbsp; / &nbsp; Growth strategy
+
 # Growth Strategy & Unit Economics
 
 **Customer acquisition, retention and channel profitability on a UK futures platform**
 
-Sebastian Guo · July–December 2025 · SQL · Python · Cohort analysis
+**[Live dashboard ↗](https://sebguo.github.io/exchange-growth-analytics/results/)** · [Quality rules](sql/quality.sql) · [Cohorts](sql/cohorts.sql) · [Financial metrics](sql/performance.sql)
 
 Where should the next dollar of acquisition spend go? Compare seven channels after account review, partner payouts and a common 30-day observation window.
 
-**Case scope** · 12,023 registrations and 4,211 first traders before review · $300,000 modelled spend · Synthetic account records
-
-[Live Dashboard](https://sebguo.github.io/exchange-growth-analytics/results/) · [Quality rules](sql/quality.sql) · [Cohort analysis](sql/cohorts.sql) · [Financial metrics](sql/performance.sql)
+**Jul–Dec 2025** · 12,023 registrations and 4,211 first traders before review · $300,000 modelled spend · Synthetic account records
 
 ## Executive summary
 
