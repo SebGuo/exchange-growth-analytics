@@ -5,3 +5,6 @@
 # Include SQL source files in language statistics
 *.sql linguist-detectable=true
 *.sql linguist-language=SQL
+
+# Keep the dashboard template visible in diffs but out of language statistics.
+/template.html -linguist-detectable
