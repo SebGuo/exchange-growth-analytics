@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080b10">
-<title>Channel profitability | Sebastian Guo</title>
+<title>M02 · Channel profitability | Sebastian Guo</title>
 <style>
 /* Portfolio UI · self-contained, no remote fonts or runtime dependencies */
 :root{
@@ -140,14 +140,14 @@ input{vertical-align:middle;max-width:33vw;margin:0 10px}
     <a href="https://sebguo.github.io/event-commercial-analytics/">Events</a>
     <a href="https://sebguo.github.io/customer-reactivation-analytics/">Reactivation</a>
     <a href="https://sebguo.github.io/campaign-portfolio-operations/">Planning</a>
-    <a href="https://sebguo.github.io/ai-financial-sentiment-analytics/">Applied AI<svg class="out" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+    <a href="https://sebguo.github.io/upf-business-analytics/">UPF cases<svg class="out" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
   </div>
   <a class="source" href="https://github.com/SebGuo/exchange-growth-analytics">Methods &amp; code <svg class="out" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
 </div>
 <main>
 <header class="hero">
   <div class="art" aria-hidden="true"></div>
-  <div class="eyebrow">UK growth strategy</div>
+  <div class="eyebrow">M02 / UK growth strategy</div>
   <h1>Channel profitability</h1>
   <p>Compare acquisition costs, paid trading and retention across seven UK channels.</p>
   <div class="meta"><span>To CUTOFF_DATE</span><span>Synthetic · USD</span><span>Eligible accounts</span></div>
@@ -173,7 +173,7 @@ input{vertical-align:middle;max-width:33vw;margin:0 10px}
 <div class="scroll"><table><thead><tr><th>Month</th><th>Notional</th><th>Gross fees</th><th>KOL / BD share</th><th>Retained fees</th><th>Large clients</th><th>Large-client fee share</th></tr></thead><tbody id="desk"></tbody></table></div><div class="note" id="risk"></div></section>
 
 <section><details><summary>Definitions and data provenance</summary><p>The distributed example uses generated user and event records calibrated to the author’s reported operating scale. No customer data or internal company extracts are included. Channel outcomes illustrate the analysis.</p><p>Zero-fee fills are excluded from activation, retention, revenue and monthly tier calculations. Activation counts first trades on days 0–6 after registration. Retention counts a trade on the exact day after the first trade, among traders old enough to observe that day. Repeat means two or more trades, including same-day trades.</p><p>Economics use days 0–29 after signup. CAC divides cohort spend by first traders. ARPU divides gross fees by registrations. ROI = (retained fees − spend) / spend. This case assumes 1 USDT per USD for budget comparisons. No other operating expenses are modelled. The LTV proxy adds four declining 15-day blocks to observed contribution and divides by activated users. These are attributed results, not estimates of causal impact.</p></details></section>
-<footer>Portfolio case study · Fee-paying futures trades only · Generated example records · All calculations run locally</footer></main>
+<footer>Portfolio case study · Fee-paying futures trades only · Generated example records · All calculations run locally<a href="https://sebguo.github.io/ai-financial-sentiment-analytics/">A01 · Applied AI</a></footer></main>
 <script>
 const auditData=AUDIT_JSON, data=DATA_JSON, el=s=>document.getElementById(s),uniq=(r,k)=>[...new Set(r.map(x=>x[k]))].sort(),fmt=x=>x==null?'—':x.toLocaleString('en-US',{maximumFractionDigits:0}),money=x=>x==null?'—':x.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2}),pct=x=>x==null?'—':(100*x).toFixed(2)+'%',div=(a,b)=>b?a/b:null,sum=(r,k)=>r.reduce((a,b)=>a+(b[k]||0),0),safe=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),ratio=(r,k,h)=>div(sum(r,k),sum(r,h)),channels=uniq(data,'channel'),months=uniq(data,'month');
 for(const [id,arr] of [['mo',months],['ch',channels]])for(const v of arr)el(id).add(new Option(v,v))
