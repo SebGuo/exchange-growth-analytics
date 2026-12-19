@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **01** &nbsp; / &nbsp; Growth strategy
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **02** &nbsp; / &nbsp; Growth strategy
 
 # Growth Strategy & Unit Economics
 
@@ -9,6 +9,8 @@
 Where should the next dollar of acquisition spend go? Compare seven channels after account review, partner payouts and a common 30-day observation window.
 
 **Jul–Dec 2025** · 12,023 registrations and 4,211 first traders before review · $300,000 modelled spend · Synthetic account records
+
+**Reading the results.** The UK [app distribution study](https://github.com/SebGuo/global-app-distribution-operations) uses the same accounts. Channel and registration route describe different attributes of each signup. The public model illustrates budget choices and does not reproduce historical quarterly changes in acquisition cost or marketing ROI.
 
 ## Executive summary
 
@@ -57,7 +59,7 @@ The raw conversion rate is 35.02%. Screening the example records yields 35.09%. 
 
 ### Trading volume and customer segments
 
-The example produces **7.22 billion USDT** of eligible fee-bearing futures volume for new accounts. It covers neither spot nor existing customers. No historical spot/futures split is inferred. The 4,211 first traders set the scale of the case. Its activation metric requires a paid fill. A waived fill never starts the retention clock.
+The **7.22 billion USDT** figure is simulated fee-bearing futures volume for new accounts only. It excludes spot trades and existing customers. It cannot be used to estimate total UK trading volume. The 4,211 first traders set the scale of the case. Its activation metric requires a paid fill. A waived fill never starts the retention clock.
 
 - [Zero-fee audit](results/waivers.csv) groups excluded fills by registration month, channel and screening outcome. The example excludes 952 fills totalling 15,334,669 USDT. Of the original accounts, 369 had waived fills only. Classify each fill upstream using its pair, execution time and actual fee status.
 - [Monthly tiers](results/tiers.csv) use paid executed volume per person. VIP starts at 50M USDT and the illustrative VVIP threshold is above 100M. VIP totals in the trading desk include VVIP. Network tiers require independent partner books, available only in the event study.
