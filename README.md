@@ -1,4 +1,4 @@
-[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **M02** &nbsp; / &nbsp; Growth strategy
+[Sebastian Guo](https://github.com/SebGuo) &nbsp; / &nbsp; **M02** &nbsp; / &nbsp; Growth strategy &nbsp; / &nbsp; [Case study](https://sebguo.github.io/cases/m02/) · [Portfolio](https://sebguo.github.io/)
 
 # Growth Strategy & Unit Economics
 
