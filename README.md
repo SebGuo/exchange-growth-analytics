@@ -45,6 +45,21 @@ The [January–June event study](https://github.com/SebGuo/event-commercial-anal
 
 The raw conversion rate is 35.02%. Screening the example records yields 35.09%. The gross count remains available for audit. The analysis excludes unresolved accounts from both numerator and denominator, retains their acquisition spend and never deletes source records. A failed check is not an abuse verdict. A refreshed snapshot can change eligibility retroactively. Use dated snapshots for historical decisions.
 
+### Referral rewards after account review
+
+I checked regional eligibility, reviewed reward lists and followed up on suspected incentive abuse. A referral form records a claim. It cannot establish the inviter, confirm a paid trade or prove an award is due.
+
+[Run the standalone SQLite example](referral_review.sql) to reconcile two illustrative rounds. It reduces ten submissions to eight round–invitee claims. One has already been paid. Two different inviters claim the same invitee in another case, so that claim waits for review. Only one new $5 award is ready. This example assumes a separate entitlement for each round and does not add spend to the acquisition model.
+
+| Check | Decision |
+|---|---|
+| Repeated form or existing ledger entry | Count one claim per offer and invitee. Suppress a second payment. |
+| Conflicting referrals or missing eligibility evidence | Keep the claim on hold and retain the reason. |
+| Ineligible market, self-referral or waived fees only | Apply the offer terms independently of account risk. |
+| Final approval | Recheck the payout ledger at settlement and enforce a unique offer–invitee key. |
+
+For a different decision, see [whether incentives bring existing customers back](https://github.com/SebGuo/customer-reactivation-analytics).
+
 ### Channel attribution
 
 **Attribution.** Normalise case and remove query strings, fragments and trailing slashes. Match only a complete final path component: /mexc-uk, /mexcuk or /mexc-ukgb. A match sets Direct unless it conflicts with Creators (KOL) or Partners (BD), in which case hold for attribution review. Other referrals remain Referral. Organic remains distinct. Direct here means identifiable house invitation traffic. Missing referrers alone do not prove direct acquisition. Pass pre-resolved source codes when there is no known path. Review precedence is confirmed abuse, suspected abuse, failed or pending VPN recheck, attribution conflict, eligible. Never infer abuse from mere VPN use, low activity or a single trade.
