@@ -6,6 +6,8 @@
 
 **[Live dashboard ↗](https://sebguo.github.io/exchange-growth-analytics/results/)** · [Quality rules](sql/quality.sql) · [Cohorts](sql/cohorts.sql) · [Financial metrics](sql/performance.sql)
 
+[![UK channel economics with cohort and funnel comparisons](dashboard-preview.jpg)](https://sebguo.github.io/exchange-growth-analytics/results/)
+
 Where should the next dollar of acquisition spend go? Compare seven channels after account review, partner payouts and a common 30-day observation window.
 
 **Jul–Dec 2025** · 12,023 registrations and 4,211 first traders before review · $300,000 modelled spend · Synthetic account records
