@@ -2,7 +2,7 @@
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080b10">
-<title>M02 · Channel profitability | Sebastian Guo</title>
+<title>M02 · Customer acquisition economics | Sebastian Guo</title>
 <style>
 /* Portfolio UI · self-contained, no remote fonts or runtime dependencies */
 :root{
@@ -150,24 +150,93 @@ body.bb .sg-brief{--h:#7ce6ff;--tx:#cbd6ef;--rule:#394059;--fill:#141b31}
 .sg-overview a{color:#ab1230;white-space:nowrap}
 @media(max-width:850px){.sg-brief .sg-parts,.sg-brief .sg-notes{grid-template-columns:1fr;gap:13px}.sg-brief>summary{display:grid;grid-template-columns:1fr auto;gap:4px 14px;padding:12px 0}.sg-brief>summary:after{grid-column:2;grid-row:1/3}.sg-brief .sg-parts{padding:14px}.sg-overview{display:grid;gap:6px}}
 </style>
+<style>
+.sg-nav{display:flex;align-items:center;gap:6px;flex-shrink:0;font:600 13px/1.3 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+.sg-nav a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 10px;gap:5px;color:inherit;text-decoration:none;white-space:nowrap;letter-spacing:-.01em}
+.sg-nav .jump{border:1px solid var(--nav-edge);background:var(--nav-fill);color:var(--accent);border-radius:8px;padding:0 14px}
+.sg-nav a:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+.sg-nav .jump:hover{background:var(--accent);color:var(--nav-ink)}
+.sg-nav a:not(.jump):hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+.sg-nav svg{width:12px;height:12px}
+@media screen and (max-width:680px){
+ .sg-nav{gap:3px;font-size:12px}
+ .sg-nav .jump{padding-inline:10px}
+ .sg-nav a{padding-inline:7px}
+ .sg-nav svg{display:none}
+}
+@media screen and (max-width:540px){
+ .sg-nav .expand{display:none}
+}
+@media screen and (max-width:359px){
+ .sg-nav .jump{padding-inline:7px}
+ .sg-nav a{padding-inline:6px}
+}
+@media print{.sg-nav{display:none}}
+@media screen{
+ .mast{--nav-edge:var(--edge);--nav-fill:var(--wash);--nav-ink:#0b0f16;display:grid;grid-template-columns:1fr auto;align-items:center;padding-top:9px;gap:8px 0}
+ .mast .identity{min-height:44px;width:fit-content}
+ .mast .identity small{font-size:13px;font-weight:400;line-height:1.2;padding-left:14px;margin-left:4px;border-left:1px solid var(--line);letter-spacing:0}
+ .mast .dest{grid-area:2/1/3/-1;display:flex;justify-content:space-between;align-items:center;height:51px;gap:12px;margin:0;border-top:1px solid var(--soft)}
+ .mast .dest a{gap:7px;line-height:1.35}
+ .mast .dest a i{font:11px/1.3 var(--mono);color:var(--dim)}
+ .mast .dest [aria-current] i{color:inherit}
+ .mast .source{min-height:44px}
+ .mast .dest .source{height:36px;min-height:36px;gap:5px;font-weight:650;color:#dce7f2}
+ .quick-pick{display:none}
+}
+@media screen and (max-width:1070px){
+ .mast .dest{display:none}
+ .quick-pick{display:flex;grid-area:2/1/3/-1;align-items:center;gap:12px;padding:0 0 11px}
+ .quick-pick select{width:100%;min-width:0;flex:1;min-height:44px;font-size:13px;letter-spacing:0}
+ .quick-pick .source{display:inline-flex;gap:5px}
+}
+@media screen and (max-width:760px){
+ .mast .identity small{display:none}
+ .hero h1{width:72%;font-size:clamp(25px,6.9vw,38px);overflow-wrap:normal}
+ .hero p{max-width:100%}
+}
+@media screen and (max-width:540px){
+ .mast .identity b{display:none}
+ .mast .identity span{width:35px;height:34px}
+ .quick-pick{gap:8px}
+ .quick-pick .source{font-size:12px;padding-inline:9px}
+ .quick-pick .source span{display:none}
+ .quick-pick select{font-size:12px;padding-left:10px}
+ .hero .art{top:18px}
+}
+</style>
 </head><body>
 <div class="mast">
-  <a class="identity" href="https://sebguo.github.io/"><span aria-hidden="true">SG</span>Sebastian Guo</a>
-  <div class="dest" role="navigation" aria-label="Portfolio">
-    <a href="https://sebguo.github.io/global-app-distribution-operations/">Mobile</a>
-    <a href="https://sebguo.github.io/exchange-growth-analytics/results/" aria-current="page">Growth</a>
-    <a href="https://sebguo.github.io/event-commercial-analytics/">Events</a>
-    <a href="https://sebguo.github.io/customer-reactivation-analytics/">Reactivation</a>
-    <a href="https://sebguo.github.io/campaign-portfolio-operations/">Planning</a>
-    <a href="https://sebguo.github.io/upf-business-analytics/">UPF cases<svg class="out" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+  <a class="identity" href="https://sebguo.github.io/" aria-label="Sebastian Guo home"><span aria-hidden="true">SG</span><b>Sebastian Guo</b><small>MEXC Global</small></a>
+  <nav class="sg-nav" aria-label="Related links">
+    <a class="jump" href="https://sebguo.github.io/upf-business-analytics/" aria-label="UPF dashboards"><span>UPF<span class="expand"> dashboards</span> →</span></a>
+    <a href="https://github.com/SebGuo" aria-label="Sebastian Guo on GitHub">GitHub <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+    <a href="https://sebguo.github.io/" aria-label="Sebastian Guo’s portfolio">Portfolio <svg viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+  </nav>
+  <nav class="dest" aria-label="MEXC dashboards">
+    <a href="https://sebguo.github.io/global-app-distribution-operations/"><i>M01</i>App Distribution</a>
+    <a href="https://sebguo.github.io/exchange-growth-analytics/results/" aria-current="page"><i>M02</i>Acquisition Economics</a>
+    <a href="https://sebguo.github.io/event-commercial-analytics/"><i>M03</i>Event ROI</a>
+    <a href="https://sebguo.github.io/customer-reactivation-analytics/"><i>M04</i>Customer Reactivation</a>
+    <a href="https://sebguo.github.io/campaign-portfolio-operations/"><i>M05</i>Campaign Scheduling</a>
+    <a class="source" aria-label="Project methods and code" href="https://github.com/SebGuo/exchange-growth-analytics"><span>Project </span>Code <svg class="out" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
+  </nav>
+  <div class="quick-pick">
+    <select aria-label="Choose a MEXC dashboard" onchange="location.href=this.value">
+      <option value="https://sebguo.github.io/global-app-distribution-operations/">M01 · App Distribution</option>
+      <option value="https://sebguo.github.io/exchange-growth-analytics/results/" selected>M02 · Acquisition Economics</option>
+      <option value="https://sebguo.github.io/event-commercial-analytics/">M03 · Event ROI</option>
+      <option value="https://sebguo.github.io/customer-reactivation-analytics/">M04 · Customer Reactivation</option>
+      <option value="https://sebguo.github.io/campaign-portfolio-operations/">M05 · Campaign Scheduling</option>
+    </select>
+    <a class="source" aria-label="Project methods and code" href="https://github.com/SebGuo/exchange-growth-analytics"><span>Project </span>Code <svg class="out" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
   </div>
-  <a class="source" href="https://github.com/SebGuo/exchange-growth-analytics">Methods &amp; code <svg class="out" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3H13V12"/></svg></a>
 </div>
 <main>
 <header class="hero">
   <div class="art" aria-hidden="true"></div>
   <div class="eyebrow">M02 / UK growth strategy</div>
-  <h1>Channel profitability</h1>
+  <h1>Customer acquisition economics</h1>
   <p>Compare acquisition costs, paid trading and retention across seven UK channels.</p>
   <div class="meta"><span>To CUTOFF_DATE</span><span>Synthetic · USD</span><span>Eligible accounts</span></div>
 </header>
@@ -193,7 +262,7 @@ body.bb .sg-brief{--h:#7ce6ff;--tx:#cbd6ef;--rule:#394059;--fill:#141b31}
 <div class="scroll"><table><thead><tr><th>Month</th><th>Notional</th><th>Gross fees</th><th>KOL / BD share</th><th>Retained fees</th><th>Large clients</th><th>Large-client fee share</th></tr></thead><tbody id="desk"></tbody></table></div><div class="note" id="risk"></div></section>
 
 <section><details><summary>Definitions and data provenance</summary><p>The distributed example uses generated user and event records calibrated to the author’s reported operating scale. No customer data or internal company extracts are included. Channel outcomes illustrate the analysis.</p><p>Zero-fee fills are excluded from activation, retention, revenue and monthly tier calculations. Activation counts first trades on days 0–6 after registration. Retention counts a trade on the exact day after the first trade, among traders old enough to observe that day. Repeat means two or more trades, including same-day trades.</p><p>Economics use days 0–29 after signup. CAC divides cohort spend by first traders. ARPU divides gross fees by registrations. ROI = (retained fees − spend) / spend. This case assumes 1 USDT per USD for budget comparisons. No other operating expenses are modelled. The LTV proxy adds four declining 15-day blocks to observed contribution and divides by activated users. These are attributed results, not estimates of causal impact.</p></details></section>
-<footer>Portfolio case study · Fee-paying futures trades only · Generated example records · All calculations run locally<a href="https://sebguo.github.io/ai-financial-sentiment-analytics/">A01 · Applied AI</a></footer></main>
+<footer>Portfolio case study · Fee-paying futures trades only · Generated example records · All calculations run locally<a href="https://sebguo.github.io/ai-financial-sentiment-analytics/">A01 · Sentiment Analysis</a></footer></main>
 <script>
 const auditData=AUDIT_JSON, data=DATA_JSON, el=s=>document.getElementById(s),uniq=(r,k)=>[...new Set(r.map(x=>x[k]))].sort(),fmt=x=>x==null?'—':x.toLocaleString('en-US',{maximumFractionDigits:0}),money=x=>x==null?'—':x.toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:2}),pct=x=>x==null?'—':(100*x).toFixed(2)+'%',div=(a,b)=>b?a/b:null,sum=(r,k)=>r.reduce((a,b)=>a+(b[k]||0),0),safe=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),ratio=(r,k,h)=>div(sum(r,k),sum(r,h)),channels=uniq(data,'channel'),months=uniq(data,'month');
 for(const [id,arr] of [['mo',months],['ch',channels]])for(const v of arr)el(id).add(new Option(v,v))
@@ -232,7 +301,7 @@ function show(){
  el('ret').innerHTML=groups.map(c=>{let a=r.filter(x=>x.channel===c);return '<tr><td>'+safe(c)+'</td>'+[['ft7','eligible7'],['r1','e1'],['r7','e7'],['r30','e30']].map(([v,d])=>'<td>'+pct(ratio(a,v,d))+' <small>'+sum(a,v)+' / '+sum(a,d)+'</small></td>').join('')+'</tr>'}).join('')
 }
 for(let id of ['mo','ch','mode','decay'])el(id).oninput=show
-el('reset').onclick=()=>{for(let s of document.querySelectorAll('select'))s.selectedIndex=0;el('decay').value=70;show()}
+el('reset').onclick=()=>{for(let s of document.querySelectorAll('main select'))s.selectedIndex=0;el('decay').value=70;show()}
 el('save').onclick=()=>{let cols=Object.keys(data[0]),quote=v=>'"'+String(v??'').replaceAll('"','""')+'"',csv=[cols.join(','),...rows.map(x=>cols.map(k=>quote(k==='ltv90_proxy'&&x.ft30?(x.contribution+x.late*[1,2,3,4].reduce((a,b)=>a+(el('decay').value/100)**b,0))/x.ft30:x[k])).join(','))].join('\n');let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='cohorts.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 show()
 </script></body></html>
