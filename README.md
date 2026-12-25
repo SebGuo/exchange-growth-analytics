@@ -10,13 +10,15 @@
 
 Where should the next dollar of acquisition spend go? Compare seven channels after account review, partner payouts and a common 30-day observation window.
 
-**Jul–Dec 2025** · 12,023 registrations and 4,211 first traders before review · $300,000 modelled spend · Synthetic account records
+**MEXC responsibilities and results.** Managed $300,000+ across 30+ UK campaigns. In Q4 2025, customer acquisition cost fell 25% and marketing ROI rose 35% versus Q3. The public model below illustrates budget allocation using generated records.
+
+**Jul 2025 – Dec 2025** · 12,023 registrations and 4,211 first traders before review · $300,000 modelled spend · Synthetic account records
 
 **Reading the results.** The UK [app distribution study](https://github.com/SebGuo/global-app-distribution-operations) uses the same accounts. Channel and registration route describe different attributes of each signup. The public model illustrates budget choices and does not reproduce historical quarterly changes in acquisition cost or marketing ROI.
 
 ## Executive summary
 
-**Test a small shift from paid social to paid search.** In the July–November cohorts, search returned 442.7% on $44,000 of spend versus 33.9% on $72,500 for social. These are simulated averages. Keep a control group and expand only if incremental retained fees cover the additional spend without reducing day-30 retention.
+**Test a small shift from paid social to paid search.** In the Jul 2025 – Nov 2025 cohorts, search returned 442.7% on $44,000 of spend versus 33.9% on $72,500 for social. These are simulated averages. Keep a control group and expand only if incremental retained fees cover the additional spend without reducing day-30 retention.
 
 | Evidence | Decision | What to check next |
 |---|---|---|
@@ -30,7 +32,7 @@ Where should the next dollar of acquisition spend go? Compare seven channels aft
 
 This case draws on my experience with UK exchange growth, customer activation and channel budgets. The pre-review totals of **12,023 registrations and 4,211 first traders** are reported operating benchmarks. The public release constructs example records at that scale. It contains no production exports, customer identifiers, IP addresses or private affiliate contracts. The three UK route labels and the fee and segmentation parameters are case inputs, not a statement of current public exchange policy. The model allocates $300,000 across six months. All distributions, flags, other counts and financial results below are generated case outputs.
 
-The [January–June event study](https://github.com/SebGuo/event-commercial-analytics) covers offline acquisition. The two studies use independent datasets. Keep their customer counts, budgets and revenue separate.
+The [Jan 2025 – Jun 2025 event study](https://github.com/SebGuo/event-commercial-analytics) covers offline acquisition. The two studies use independent datasets. Keep their customer counts, budgets and revenue separate.
 
 ## Acquisition and customer quality
 
