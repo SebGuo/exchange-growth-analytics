@@ -150,3 +150,8 @@ node test_dashboard.js
 ~~~
 
 The last command optionally uses Node 18+ to test dashboard logic without a browser. The seeded generator fixes raw activation, assigns review flags, varies trading intensity and creates a heavy volume tail. Flags are illustrative, not inferred from customer behaviour. No analytics claim should be taken as an abuse detection accuracy estimate.
+
+
+### Try the analysis
+
+[Watch a 30-second example](https://sebguo.github.io/agent-skills/media/exchange-analytics-pro.mp4) · [Check acquisition cost per first fee-paying trader on Agensi](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=gh_m02_en_exchange1)
