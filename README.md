@@ -18,7 +18,16 @@ Where should the next dollar of acquisition spend go? Compare seven channels aft
 
 ## Executive summary
 
-**Test a small shift from paid social to paid search.** In the Jul 2025 – Nov 2025 cohorts, search returned 442.7% on $44,000 of spend versus 33.9% on $72,500 for social. These are simulated averages. Keep a control group and expand only if incremental retained fees cover the additional spend without reducing day-30 retention.
+**Test a small shift from paid social to paid search.** In the July–November model, search delivered nine more first paid traders on $28,500 less spend. Its larger advantage came from the fees those customers generated.
+
+| First 30 days after signup | First paid traders | Retained fees | Acquisition spend | Contribution after spend | ROI |
+|---|---:|---:|---:|---:|---:|
+| Paid search | 572 | $238,766 | $44,000 | $194,766 | 442.7% |
+| Paid social | 563 | $97,077 | $72,500 | $24,577 | 33.9% |
+
+Across all seven channels, the model generated $929,445.58 in gross fees. After $202,552.28 in partner payouts and $250,000 in acquisition spend, $476,893.30 remained before other operating costs. December’s $50,000 is excluded until every signup has 30 days of follow-up.
+
+**Next test.** Keep total spend fixed. Randomly assign comparable UK regions to the existing mix or a small reallocation. Expand only if contribution per region improves without a fall in day-30 retention. Check whether the result holds after removing large-client months.
 
 | Evidence | Decision | What to check next |
 |---|---|---|
